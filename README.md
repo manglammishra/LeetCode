@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/manglammishra/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0198-house-robber](https://github.com/manglammishra/LeetCode/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/manglammishra/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/manglammishra/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
@@ -14,12 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/manglammishra/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0198-house-robber](https://github.com/manglammishra/LeetCode/tree/master/0198-house-robber) |
 | [0746-min-cost-climbing-stairs](https://github.com/manglammishra/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manglammishra/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/manglammishra/LeetCode/tree/master/0063-unique-paths-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manglammishra/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
 ## Math
