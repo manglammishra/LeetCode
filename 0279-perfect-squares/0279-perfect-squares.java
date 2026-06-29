@@ -13,6 +13,6 @@ class Solution {
             ans = Math.min(ans, 1+solve(n - i*i));
         }
         dp[n]=ans;
-        return ans;
+        return dp[n];
     }
 }
