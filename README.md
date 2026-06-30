@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/manglammishra/LeetCode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [1207-unique-number-of-occurrences](https://github.com/manglammishra/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 ## Sorting
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/manglammishra/LeetCode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 ## Breadth-First Search
 |  |
@@ -81,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/manglammishra/LeetCode/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
