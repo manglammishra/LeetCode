@@ -7,4 +7,7 @@ class Solution {
         }
         return sum;
     }
+    // if (i >= nums.length) return 0;         Thinking for recursion
+    //     int min = Math.min(nums[i], nums[i + 1]);
+    //     return pairMin + solve(nums,i+2);
 }
