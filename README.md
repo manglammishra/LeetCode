@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/manglammishra/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/manglammishra/LeetCode/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1207-unique-number-of-occurrences](https://github.com/manglammishra/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manglammishra/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/manglammishra/LeetCode/tree/master/0062-unique-paths) |
 | [0279-perfect-squares](https://github.com/manglammishra/LeetCode/tree/master/0279-perfect-squares) |
+| [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
 ## Number Theory
 |  |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/manglammishra/LeetCode/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
+| [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Counting
 |  |
@@ -119,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/manglammishra/LeetCode/tree/master/0561-array-partition) |
 | [0860-lemonade-change](https://github.com/manglammishra/LeetCode/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Counting Sort
 |  |
