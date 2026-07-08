@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/manglammishra/LeetCode/tree/master/0494-target-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/manglammishra/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/manglammishra/LeetCode/tree/master/1025-divisor-game) |
+| [1143-longest-common-subsequence](https://github.com/manglammishra/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manglammishra/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/manglammishra/LeetCode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Matrix
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/manglammishra/LeetCode/tree/master/0409-longest-palindrome) |
 | [1002-find-common-characters](https://github.com/manglammishra/LeetCode/tree/master/1002-find-common-characters) |
+| [1143-longest-common-subsequence](https://github.com/manglammishra/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
 |  |
 | ------- |
