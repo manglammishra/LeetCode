@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/manglammishra/LeetCode/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/manglammishra/LeetCode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/manglammishra/LeetCode/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/manglammishra/LeetCode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/manglammishra/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/manglammishra/LeetCode/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
@@ -169,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/manglammishra/LeetCode/tree/master/1025-divisor-game) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/manglammishra/LeetCode/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
