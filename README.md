@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/manglammishra/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/manglammishra/LeetCode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3046-split-the-array](https://github.com/manglammishra/LeetCode/tree/master/3046-split-the-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/manglammishra/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1331-rank-transform-of-an-array](https://github.com/manglammishra/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
+| [3046-split-the-array](https://github.com/manglammishra/LeetCode/tree/master/3046-split-the-array) |
 ## Sorting
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
+| [3046-split-the-array](https://github.com/manglammishra/LeetCode/tree/master/3046-split-the-array) |
 ## Breadth-First Search
 |  |
 | ------- |
