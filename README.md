@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/manglammishra/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/manglammishra/LeetCode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
 | [3046-split-the-array](https://github.com/manglammishra/LeetCode/tree/master/3046-split-the-array) |
 ## Dynamic Programming
 |  |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/manglammishra/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manglammishra/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
 ## Combinatorics
 |  |
 | ------- |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/manglammishra/LeetCode/tree/master/0682-baseball-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/manglammishra/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
 ## Brainteaser
 |  |
 | ------- |
