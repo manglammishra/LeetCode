@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/manglammishra/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2651-calculate-delayed-arrival-time](https://github.com/manglammishra/LeetCode/tree/master/2651-calculate-delayed-arrival-time) |
+| [3099-harshad-number](https://github.com/manglammishra/LeetCode/tree/master/3099-harshad-number) |
 | [3227-vowels-game-in-a-string](https://github.com/manglammishra/LeetCode/tree/master/3227-vowels-game-in-a-string) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/manglammishra/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
