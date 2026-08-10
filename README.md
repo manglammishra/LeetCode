@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/manglammishra/LeetCode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/manglammishra/LeetCode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/manglammishra/LeetCode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/manglammishra/LeetCode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/manglammishra/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/manglammishra/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/manglammishra/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/manglammishra/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/manglammishra/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/manglammishra/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/manglammishra/LeetCode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/manglammishra/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/manglammishra/LeetCode/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/manglammishra/LeetCode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
