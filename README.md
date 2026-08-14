@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/manglammishra/LeetCode/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/manglammishra/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [0202-happy-number](https://github.com/manglammishra/LeetCode/tree/master/0202-happy-number) |
 | [0279-perfect-squares](https://github.com/manglammishra/LeetCode/tree/master/0279-perfect-squares) |
 | [0441-arranging-coins](https://github.com/manglammishra/LeetCode/tree/master/0441-arranging-coins) |
 | [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/manglammishra/LeetCode/tree/master/0049-group-anagrams) |
 | [0142-linked-list-cycle-ii](https://github.com/manglammishra/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/manglammishra/LeetCode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/manglammishra/LeetCode/tree/master/0202-happy-number) |
 | [0290-word-pattern](https://github.com/manglammishra/LeetCode/tree/master/0290-word-pattern) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/manglammishra/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/manglammishra/LeetCode/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/manglammishra/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0142-linked-list-cycle-ii](https://github.com/manglammishra/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/manglammishra/LeetCode/tree/master/0202-happy-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/manglammishra/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -367,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/manglammishra/LeetCode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/manglammishra/LeetCode/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/manglammishra/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/manglammishra/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
