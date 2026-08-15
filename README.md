@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/manglammishra/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1002-find-common-characters](https://github.com/manglammishra/LeetCode/tree/master/1002-find-common-characters) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/manglammishra/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1207-unique-number-of-occurrences](https://github.com/manglammishra/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manglammishra/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1331-rank-transform-of-an-array](https://github.com/manglammishra/LeetCode/tree/master/1331-rank-transform-of-an-array) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/manglammishra/LeetCode/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/manglammishra/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1331-rank-transform-of-an-array](https://github.com/manglammishra/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/manglammishra/LeetCode/tree/master/0561-array-partition) |
 | [0860-lemonade-change](https://github.com/manglammishra/LeetCode/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/manglammishra/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Counting Sort
 |  |
