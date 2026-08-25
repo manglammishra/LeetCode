@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/manglammishra/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/manglammishra/LeetCode/tree/master/0409-longest-palindrome) |
+| [0451-sort-characters-by-frequency](https://github.com/manglammishra/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/manglammishra/LeetCode/tree/master/0645-set-mismatch) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/manglammishra/LeetCode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/manglammishra/LeetCode/tree/master/0169-majority-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/manglammishra/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0451-sort-characters-by-frequency](https://github.com/manglammishra/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0561-array-partition](https://github.com/manglammishra/LeetCode/tree/master/0561-array-partition) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/manglammishra/LeetCode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
+| [0451-sort-characters-by-frequency](https://github.com/manglammishra/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/manglammishra/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/manglammishra/LeetCode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/manglammishra/LeetCode/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/manglammishra/LeetCode/tree/master/0409-longest-palindrome) |
+| [0451-sort-characters-by-frequency](https://github.com/manglammishra/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0516-longest-palindromic-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/manglammishra/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/manglammishra/LeetCode/tree/master/0647-palindromic-substrings) |
@@ -365,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/manglammishra/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Union-Find
 |  |
@@ -381,4 +386,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/manglammishra/LeetCode/tree/master/0202-happy-number) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/manglammishra/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
