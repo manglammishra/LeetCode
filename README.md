@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2960-count-tested-devices-after-test-operations](https://github.com/manglammishra/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
 | [3046-split-the-array](https://github.com/manglammishra/LeetCode/tree/master/3046-split-the-array) |
+| [3248-snake-in-matrix](https://github.com/manglammishra/LeetCode/tree/master/3248-snake-in-matrix) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/manglammishra/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/manglammishra/LeetCode/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/manglammishra/LeetCode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3227-vowels-game-in-a-string](https://github.com/manglammishra/LeetCode/tree/master/3227-vowels-game-in-a-string) |
+| [3248-snake-in-matrix](https://github.com/manglammishra/LeetCode/tree/master/3248-snake-in-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/manglammishra/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/manglammishra/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
+| [3248-snake-in-matrix](https://github.com/manglammishra/LeetCode/tree/master/3248-snake-in-matrix) |
 ## Brainteaser
 |  |
 | ------- |
