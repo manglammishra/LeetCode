@@ -10,15 +10,10 @@
  */
 class Solution {
     public int getDecimalValue(ListNode head) {
-        ArrayList<Integer> list = new ArrayList<>();
-        ListNode temp = head;
-        while(temp!=null){
-            list.add(temp.val);
-            temp = temp.next;
-        }
-        int num=0;
-        for(int dig: list){
-            num = num*2+dig;
+        int num = 0;
+        while (head != null) {
+            num = num*2+head.val;
+            head = head.next;
         }
         return num;
     }
