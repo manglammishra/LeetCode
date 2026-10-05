@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/manglammishra/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/manglammishra/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2326-spiral-matrix-iv](https://github.com/manglammishra/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/manglammishra/LeetCode/tree/master/0063-unique-paths-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manglammishra/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [2326-spiral-matrix-iv](https://github.com/manglammishra/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [2614-prime-in-diagonal](https://github.com/manglammishra/LeetCode/tree/master/2614-prime-in-diagonal) |
 ## Math
 |  |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/manglammishra/LeetCode/tree/master/0682-baseball-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/manglammishra/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2326-spiral-matrix-iv](https://github.com/manglammishra/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/manglammishra/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
 | [3248-snake-in-matrix](https://github.com/manglammishra/LeetCode/tree/master/3248-snake-in-matrix) |
@@ -403,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/manglammishra/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/manglammishra/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/manglammishra/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2326-spiral-matrix-iv](https://github.com/manglammishra/LeetCode/tree/master/2326-spiral-matrix-iv) |
 ## Recursion
 |  |
 | ------- |
