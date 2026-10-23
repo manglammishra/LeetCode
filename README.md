@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3046-split-the-array](https://github.com/manglammishra/LeetCode/tree/master/3046-split-the-array) |
 | [3248-snake-in-matrix](https://github.com/manglammishra/LeetCode/tree/master/3248-snake-in-matrix) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manglammishra/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/manglammishra/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/manglammishra/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/manglammishra/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/manglammishra/LeetCode/tree/master/3731-find-missing-elements) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2869-minimum-operations-to-collect-elements](https://github.com/manglammishra/LeetCode/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/manglammishra/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2917-find-the-k-or-of-an-array](https://github.com/manglammishra/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/manglammishra/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Tree
 |  |
 | ------- |
