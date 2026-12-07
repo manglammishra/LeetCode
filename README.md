@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2079-watering-plants](https://github.com/manglammishra/LeetCode/tree/master/2079-watering-plants) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/manglammishra/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/manglammishra/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2109-adding-spaces-to-a-string](https://github.com/manglammishra/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
 | [2326-spiral-matrix-iv](https://github.com/manglammishra/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/manglammishra/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/manglammishra/LeetCode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/manglammishra/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [2109-adding-spaces-to-a-string](https://github.com/manglammishra/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
 | [2409-count-days-spent-together](https://github.com/manglammishra/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3227-vowels-game-in-a-string](https://github.com/manglammishra/LeetCode/tree/master/3227-vowels-game-in-a-string) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0647-palindromic-substrings](https://github.com/manglammishra/LeetCode/tree/master/0647-palindromic-substrings) |
 | [0948-bag-of-tokens](https://github.com/manglammishra/LeetCode/tree/master/0948-bag-of-tokens) |
+| [2109-adding-spaces-to-a-string](https://github.com/manglammishra/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/manglammishra/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/manglammishra/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/manglammishra/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -408,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/manglammishra/LeetCode/tree/master/0682-baseball-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/manglammishra/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2079-watering-plants](https://github.com/manglammishra/LeetCode/tree/master/2079-watering-plants) |
+| [2109-adding-spaces-to-a-string](https://github.com/manglammishra/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
 | [2326-spiral-matrix-iv](https://github.com/manglammishra/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/manglammishra/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3028-ant-on-the-boundary](https://github.com/manglammishra/LeetCode/tree/master/3028-ant-on-the-boundary) |
