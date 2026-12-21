@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/manglammishra/LeetCode/tree/master/0645-set-mismatch) |
 | [0652-find-duplicate-subtrees](https://github.com/manglammishra/LeetCode/tree/master/0652-find-duplicate-subtrees) |
+| [0763-partition-labels](https://github.com/manglammishra/LeetCode/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/manglammishra/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manglammishra/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/manglammishra/LeetCode/tree/master/1002-find-common-characters) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/manglammishra/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/manglammishra/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/manglammishra/LeetCode/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/manglammishra/LeetCode/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/manglammishra/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/manglammishra/LeetCode/tree/master/1002-find-common-characters) |
 | [1092-shortest-common-supersequence](https://github.com/manglammishra/LeetCode/tree/master/1092-shortest-common-supersequence) |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/manglammishra/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0647-palindromic-substrings](https://github.com/manglammishra/LeetCode/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/manglammishra/LeetCode/tree/master/0763-partition-labels) |
 | [0948-bag-of-tokens](https://github.com/manglammishra/LeetCode/tree/master/0948-bag-of-tokens) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/manglammishra/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/manglammishra/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/manglammishra/LeetCode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/manglammishra/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/manglammishra/LeetCode/tree/master/0561-array-partition) |
+| [0763-partition-labels](https://github.com/manglammishra/LeetCode/tree/master/0763-partition-labels) |
 | [0860-lemonade-change](https://github.com/manglammishra/LeetCode/tree/master/0860-lemonade-change) |
 | [0948-bag-of-tokens](https://github.com/manglammishra/LeetCode/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
