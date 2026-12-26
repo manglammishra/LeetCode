@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/manglammishra/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0504-base-7](https://github.com/manglammishra/LeetCode/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/manglammishra/LeetCode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/manglammishra/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/manglammishra/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1025-divisor-game](https://github.com/manglammishra/LeetCode/tree/master/1025-divisor-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/manglammishra/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/manglammishra/LeetCode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manglammishra/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/manglammishra/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/manglammishra/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/manglammishra/LeetCode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/manglammishra/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/manglammishra/LeetCode/tree/master/0993-cousins-in-binary-tree) |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/manglammishra/LeetCode/tree/master/0137-single-number-ii) |
 | [0338-counting-bits](https://github.com/manglammishra/LeetCode/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/manglammishra/LeetCode/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/manglammishra/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2506-count-pairs-of-similar-strings](https://github.com/manglammishra/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/manglammishra/LeetCode/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/manglammishra/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/manglammishra/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/manglammishra/LeetCode/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/manglammishra/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/manglammishra/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/manglammishra/LeetCode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/manglammishra/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/manglammishra/LeetCode/tree/master/0993-cousins-in-binary-tree) |
